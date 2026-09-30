@@ -457,7 +457,6 @@ h1 {
   line-height: 1.45;
   color: var(--ink-faint);
   margin-top: 10px;
-  max-width: 34ch;
 }
 
 .tr__credit {
