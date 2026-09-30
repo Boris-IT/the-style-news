@@ -71,6 +71,7 @@ const more = live
                     // without inviting a click that goes nowhere.
                     <span class="tr__tag" aria-hidden="true">{b.tag}</span>
                   ) : null}
+                  {b.note && <span class="tr__note">{b.note}</span>}
                   {b.credit && <span class="tr__credit">Credit: {b.credit}</span>}
                 </div>
               </div>
