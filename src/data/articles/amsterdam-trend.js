@@ -35,6 +35,9 @@ export default {
       h2: 'Relaxed-fit trousers',
       img: '/images/trousers.jpg',
       alt: 'Man in a cream sweater and wide camel pleated trousers on a city street',
+      cta: 'See an example',
+      href: 'https://www.therow.com/en-nl/collections/men-pants-shorts',
+      external: true,
       text: `Skinny is done. You want space through the leg and a hem that falls straight over your shoe. Pleats are fine again. Keep the top half simple and it works with almost anything.`,
     },
 
@@ -53,6 +56,9 @@ export default {
       h2: 'Flat, low sneakers',
       img: '/images/sneakers.jpg',
       alt: 'Flat white sneakers with gum soles under a beige trouser hem',
+      cta: 'Shop similar',
+      href: 'https://www.maisonmargiela.com/en-nl/maison-margiela/men/shoes/replica/',
+      external: true,
       text: `Chunky trainers are over. Flat ones with a thin sole, in white or gum, are what you'll see everywhere. They go with everything, and they look better once they've been worn in a bit.`,
     },
 

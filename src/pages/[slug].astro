@@ -57,7 +57,15 @@ const more = live
                   <span class="tr__num">{b.num}</span>
                   <h2>{b.h2}</h2>
                   {b.cta ? (
-                    <a class="tr__cta" href={b.href} rel="sponsored noopener">{b.cta}</a>
+                    // b.external marks a link to someone else's shop: opens in a
+                    // new tab so the article stays put, and is not tagged
+                    // "sponsored" because nobody is paying us for it.
+                    <a
+                      class="tr__cta"
+                      href={b.href}
+                      rel={b.external ? 'nofollow noopener' : 'sponsored noopener'}
+                      target={b.external ? '_blank' : undefined}
+                    >{b.cta}</a>
                   ) : b.tag ? (
                     // Not a link and not focusable — it keeps the column rhythm
                     // without inviting a click that goes nowhere.
