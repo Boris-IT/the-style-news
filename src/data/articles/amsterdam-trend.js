@@ -26,8 +26,8 @@ export default {
       alt: 'Man in navy loose-fitting boxer shorts stepping out of a car on an Amsterdam canal',
       cta: 'Shop Son of John',
       note: 'Shirt fabric, cut loose. Ships worldwide.',
-      href: 'https://www.sonofjohnlabel.com/products/3-pack-i-everyday-office',
-      text: `Tight trunks are on the way out. Loose woven boxers are more comfortable and they just look better — more grown up, less teenager. The best ones we found are from <a href="https://www.sonofjohnlabel.com/products/3-pack-i-everyday-office" rel="sponsored noopener"><strong>Son of John</strong></a>. They're made from shirt fabric, which makes them thin but strong, and they come with a warranty. It's a small upgrade that lifts your whole outfit. Their own patterns, and a small logo on the back that finishes them off.`,
+      href: 'https://www.sonofjohnlabel.com/products/3-pack-everyday-office',
+      text: `Tight trunks are on the way out. Loose woven boxers are more comfortable and they just look better — more grown up, less teenager. The best ones we found are from <a href="https://www.sonofjohnlabel.com/products/3-pack-everyday-office" rel="sponsored noopener"><strong>Son of John</strong></a>. They're made from shirt fabric, which makes them thin but strong, and they come with a warranty. It's a small upgrade that lifts your whole outfit. Their own patterns, and a small logo on the back that finishes them off.`,
     },
 
     {
@@ -89,7 +89,7 @@ export default {
       type: 'cta',
       text: 'Number one on the list is from Son of John, which ships worldwide.',
       ctaText: 'Shop Son of John',
-      href: 'https://www.sonofjohnlabel.com/products/3-pack-i-everyday-office',
+      href: 'https://www.sonofjohnlabel.com/products/3-pack-everyday-office',
     },
   ],
 };
