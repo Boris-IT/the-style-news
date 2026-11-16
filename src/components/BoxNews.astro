@@ -1,0 +1,316 @@
+---
+// "Box News": the Son of John film as a page, running under this site's masthead.
+// Ported from the designer's Shopify template (prices taken out, links pointed at the shop).
+import { SITE } from '../config.js';
+import '@fontsource/archivo/latin-500.css';
+import '@fontsource/archivo/latin-600.css';
+import '@fontsource/archivo/latin-700.css';
+import '@fontsource/archivo/latin-800.css';
+import '@fontsource/archivo-narrow/latin-600.css';
+import '@fontsource/archivo-narrow/latin-700.css';
+import '@fontsource/inter/latin-400.css';
+import '@fontsource/inter/latin-500.css';
+import '@fontsource/inter/latin-600.css';
+import '../styles/box-news.css';
+
+const SHOP = `${SITE.publisherUrl}/products/3-pack-everyday-office`;
+const REVIEWS = `${SITE.publisherUrl}/pages/reviews`;
+---
+<div id="bn-root" class="bn-root">
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></symbol>
+</svg>
+
+<p class="adline">ADVERTISEMENT · BOX NEWS IS A SON OF JOHN FILM</p>
+<header class="top">
+  <span class="logo-bn" aria-label="Box News"><span>BOX</span><span>NEWS</span></span>
+  <span class="sb"><span class="live">Live · Amsterdam</span><img class="soj" src="/box-news/logo.png" alt="Son of John" width="1000" height="291"></span>
+</header>
+
+<div class="bn-main">
+<section class="hero">
+  <p class="caption-top">This is crazy. Read the whole report.</p>
+  <div class="hero-grid">
+    <figure class="still"><img src="/box-news/bn_ice.jpg" alt="Dozens of men skating on a frozen Amsterdam canal in winter coats and wide boxer shorts" width="720" height="456">
+      <div class="chyron"><span class="tag">Box News</span><span class="txt">Breaking · Amsterdam: thousands out in the snow in their underwear</span></div>
+    </figure>
+    <div class="wrap hero-copy stack" style="gap:1.05rem">
+      <p class="kicker">Breaking news from Amsterdam</p>
+      <h1>Thousands of men are out in the snow. In their underwear.</h1>
+      <p class="lede" style="color:#DADDE6">Box News sent Riley out to ask them why. Every man gave her the same answer. And it has a name.</p>
+      <div class="rateline">
+        <span class="rating" style="--r:4.55" role="img" aria-label="Rated 4.55 out of 5 in 105 store reviews">
+          <span class="stars base"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          <span class="fill"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span></span>
+        </span>
+        <span><strong>4.55</strong> from 105 store reviews</span>
+      </div>
+      <div class="links"><a class="play" href="#bn-clip">Watch the clip · 1:10</a><a class="read" href="#bn-report">Read the report ↓</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="crawl" aria-label="Store reviews">
+  <span class="tag">BOX NEWS</span>
+  <div class="crawl-track">
+    <div class="crawl-item"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>"The best fitting boxers ever!" <span class="by">Todd</span></div>
+    <div class="crawl-item"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>"Solid. Fit great. Top quality fabric." <span class="by">Daniel</span></div>
+    <div class="crawl-item"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>"Great premium quality" <span class="by">Vlad</span></div>
+    <div class="crawl-item"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>"Comfortable and looks nice" <span class="by">Dominic</span></div>
+    <div class="crawl-item" aria-hidden="true"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>"The best fitting boxers ever!" <span class="by">Todd</span></div>
+    <div class="crawl-item" aria-hidden="true"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>"Solid. Fit great. Top quality fabric." <span class="by">Daniel</span></div>
+    <div class="crawl-item" aria-hidden="true"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>"Great premium quality" <span class="by">Vlad</span></div>
+    <div class="crawl-item" aria-hidden="true"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>"Comfortable and looks nice" <span class="by">Dominic</span></div>
+  </div>
+</div>
+
+<section id="bn-report" class="on-white">
+  <div class="wide pair">
+    <figure class="still bleed"><img src="/box-news/bn_riley.jpg" alt="Reporter Riley in a camel coat with a Box News microphone on a snowy canal bridge" width="720" height="456" loading="lazy">
+      <div class="chyron"><span class="tag">Box News</span><span class="txt live">Live · Amsterdam</span></div>
+    </figure>
+    <div class="stack" style="gap:1.1rem">
+      <p class="quote">It's true, Brett. At the station, at the supermarket, on the ice. The whole city.</p>
+      <p class="who">Riley Brooks · Box News, Amsterdam</p>
+      <p>Wide boxers under winter coats, wherever you look. Nobody pulling at anything. Not one man adjusting all day.</p>
+      <p>Viewers sent in what they saw.</p>
+    </div>
+  </div>
+  <div style="margin-top:28px">
+    <div class="swipe" tabindex="0" aria-label="Viewer videos from Amsterdam">
+      <figure><div class="still vv"><img src="/box-news/bn_station.jpg" alt="A station platform packed with men in winter coats and boxer shorts beside a yellow train" width="720" height="456" loading="lazy"></div><figcaption>At the station</figcaption></figure>
+      <figure><div class="still vv"><img src="/box-news/bn_market.jpg" alt="Men in coats and boxer shorts at a supermarket entrance, red baskets in hand" width="720" height="456" loading="lazy"></div><figcaption>At the supermarket</figcaption></figure>
+      <figure><div class="still vv"><img src="/box-news/bn_ice.jpg" alt="Men skating on a frozen canal in coats and boxer shorts" width="720" height="456" loading="lazy"></div><figcaption>On the ice</figcaption></figure>
+      <figure><div class="still vv"><img src="/box-news/bn_above.jpg" alt="A crowd of men in coats and boxer shorts walking along a snowy canal, seen from above" width="720" height="456" loading="lazy"></div><figcaption>Along the canal</figcaption></figure>
+    </div>
+    <p class="wrap swipe-hint">Swipe for more →</p>
+  </div>
+</section>
+
+<section id="bn-clip" class="on-tape">
+  <div class="wrap clipgrid stack" style="gap:1.4rem">
+    <div class="clip">
+      <video controls playsinline preload="none" poster="/box-news/bn_poster.jpg" aria-label="The Box News film, 1 minute 10, with captions">
+        <source src="/box-news/box-news.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="stack" style="gap:1rem">
+      <div class="chyron"><span class="tag">Box News</span><span class="txt">The clip · 1:10</span></div>
+      <h2>Watch the whole clip.</h2>
+      <p class="muted">Brett in the studio, Riley in the snow, and the men who answered her. Captions on every line, so it works with the sound off.</p>
+    </div>
+  </div>
+</section>
+
+<section class="on-snow">
+  <div class="wide pair flip">
+    <figure class="still bleed"><img src="/box-news/bn_sam.jpg" alt="Sam in a cream cable-knit jumper and scarf, answering Riley's microphone by a snowy canal" width="720" height="456" loading="lazy">
+      <div class="chyron"><span class="tag">Box News</span><span class="txt">Why? · "So comfy"</span></div>
+    </figure>
+    <div class="stack" style="gap:1.1rem">
+      <p class="kicker" style="color:var(--chyron)">So why the boxers?</p>
+      <p class="quote">Honestly? They're so comfy and they look good. Why would I put on trousers?</p>
+      <p class="who">Sam · Canal street</p>
+      <p>Here is what Sam means. These are loose boxers made from shirting fabric. The same fine cotton as premium dress shirts.</p>
+      <p>It gets better with wear and washes, slowly turning silkier. A good boxer disappears the moment you put it on.</p>
+    </div>
+  </div>
+</section>
+
+<section class="on-white">
+  <div class="wide pair">
+    <figure class="still bleed"><img src="/box-news/bn_women.jpg" alt="Emma and Sophie at a cafe window, both wearing striped boxer shorts under their jumpers" width="720" height="456" loading="lazy">
+      <div class="chyron"><span class="tag">Box News</span><span class="txt">Developing · Girlfriends keep stealing them</span></div>
+    </figure>
+    <div class="stack" style="gap:1.1rem">
+      <p class="kicker" style="color:var(--chyron)">Ladies, what do you think?</p>
+      <div class="chat">
+        <div class="bubble">"I steal his. They're so comfy."<span>Emma</span></div>
+        <div class="bubble right">"Same. And honestly? They look hot on him."<span>Sophie</span></div>
+      </div>
+      <p>Fair warning: they tend to go missing. Usually to her side of the wardrobe.</p>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:36px">
+    <div class="splitscreen bleed" aria-label="Split screen between the studio and Amsterdam">
+      <figure><img src="/box-news/bn_brett_wife.jpg" alt="Anchor Brett at the news desk, eyes down" width="720" height="456" loading="lazy"><span class="lbl">STUDIO · BRETT</span><figcaption>"My wife has never stolen my underwear."</figcaption></figure>
+      <figure><img src="/box-news/bn_riley_wink.jpg" alt="Riley on the canal bridge with a small knowing smile" width="720" height="456" loading="lazy"><span class="lbl">AMSTERDAM · RILEY</span><figcaption>"I know why, Brett."</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="on-navy">
+  <div class="wide pair">
+    <figure class="still bleed"><img src="/box-news/bn_max.jpg" alt="Max in a long dark coat and boxer shorts, arriving with friends and their bikes by a snowy canal" width="720" height="456" loading="lazy">
+      <div class="chyron"><span class="tag">Box News</span><span class="txt">Confirmed · No itchy tag</span></div>
+    </figure>
+    <div class="stack" style="gap:1.1rem">
+      <p class="quote">I wear them all day. Nothing riding up, nothing to adjust.</p>
+      <p class="who">Max · By the bikes</p>
+    </div>
+  </div>
+  <div class="wrap stack" style="gap:1.3rem;margin-top:40px">
+    <h2>What every man there is wearing.</h2>
+    <div class="benefits">
+      <div class="benefit"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 6l7 4 7-4 8 5-4 7-3-2v18H12V16l-3 2-4-7z"/><path d="M20 10v24"/></svg><div><h3>Cut from shirt cotton.</h3><p>The only boxers made from shirting fabric. The same fine cotton as premium dress shirts.</p></div></div>
+      <div class="benefit"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 12h16l8 8-8 8H8z"/><circle cx="14" cy="20" r="2"/><path d="M5 35L35 5"/></svg><div><h3>No itchy tag.</h3><p>No tag where it itches. Nothing scratching at your back all day.</p></div></div>
+      <div class="benefit"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 14h30v6H5z"/><path d="M9 14v6M14 14v6M19 14v6M24 14v6M29 14v6"/><path d="M8 20l2 14h20l2-14"/></svg><div><h3>A waistband that can't twist.</h3><p>The elastic is woven into the fabric, not stitched on top. There's nothing to twist.</p></div></div>
+      <div class="benefit"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 8h24l2 10-6 16h-6l-2-12-2 12h-6L6 18z"/></svg><div><h3>Loose, without riding up.</h3><p>The freedom of a loose fit. It still sits flat under slim trousers.</p></div></div>
+      <div class="benefit"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="14" width="22" height="12" rx="1"/><path d="M13 20h14"/></svg><div><h3>Recognisable, without shouting.</h3><p>A small contrast logo on the right rear. At the same height as the tab on your jeans.</p></div></div>
+    </div>
+    <figure class="bleed"><img src="/box-news/bn_tag.jpg" alt="Riley holding a pair of striped boxers to the camera, the small Son of John label on the outside of the waistband" width="720" height="456" loading="lazy"></figure>
+    <div class="mini">
+      <img src="/box-news/pack.jpg" alt="The 3-Pack Everyday Office" width="1200" height="1489" loading="lazy">
+      <div class="stack" style="gap:.35rem"><span class="muted" style="font-size:.85rem">3-Pack Everyday Office</span><span style="font-size:.95rem">Oxford Stripe, Navy Gingham and Royal Pinstripe</span></div>
+    </div>
+    <div class="ask">
+      <a class="btn" href={SHOP} rel="sponsored noopener">Find your pair</a>
+      <p class="under">1-year worldwide warranty</p>
+    </div>
+  </div>
+</section>
+
+<section class="on-white">
+  <div class="wide pair flip">
+    <figure class="still bleed"><img src="/box-news/bn_reveal.jpg" alt="Riley holding up a pair of Oxford Stripe boxers by the canal, Peter in a raincoat behind her" width="720" height="456" loading="lazy">
+      <div class="chyron"><span class="tag">Box News</span><span class="txt">Son of John · The only boxers made from shirting fabric</span></div>
+    </figure>
+    <div class="stack" style="gap:1.1rem">
+      <p class="kicker" style="color:var(--chyron)">Riley, what are they called?</p>
+      <h2>Son of John. Designed right here, in Amsterdam.</h2>
+      <p>Three friends grew up in Germany, Australia and the Netherlands. Almost nobody wore loose boxers there. In Amsterdam, they were the standard.</p>
+      <p>Oskar's father founded John Crocket, a suits-and-shirts brand. For more than twenty years, it had made boxer shorts. From the same cotton as its dress shirts.</p>
+      <p>The product already existed. It had simply never been brought to the world. So they did.</p>
+    </div>
+  </div>
+</section>
+
+<section class="on-snow">
+  <div class="wide pair flip">
+    <figure class="still bleed"><img src="/box-news/bn_peter.jpg" alt="Peter, grey-haired, in a buttoned beige raincoat, speaking to the Box News camera on a snowy street" width="720" height="456" loading="lazy">
+      <div class="chyron"><span class="tag">Box News</span><span class="txt">Peter · Converted</span></div>
+    </figure>
+    <div class="stack" style="gap:1.1rem">
+      <p class="kicker" style="color:var(--chyron)">Even Peter wears them</p>
+      <p class="quote">I wore tight ones my whole life. Never again.</p>
+      <p class="who">Peter · On his way home</p>
+    </div>
+  </div>
+  <div class="wrap stack" style="gap:1.2rem;margin-top:40px">
+    <h2>The switch, in five rows.</h2>
+    <div class="vs">
+      <table>
+        <thead><tr><th scope="col"><span style="position:absolute;left:-9999px">Detail</span></th><th scope="col">Tight stretch boxers</th><th scope="col" class="us">Son of John</th></tr></thead>
+        <tbody>
+          <tr><td class="row">Fabric</td><td class="them">Stretch jersey</td><td class="us"><span class="mark yes">✓</span>Shirting cotton</td></tr>
+          <tr><td class="row">Waistband</td><td class="them">Elastic sewn on</td><td class="us"><span class="mark yes">✓</span>Woven into the fabric</td></tr>
+          <tr><td class="row">Under trousers</td><td class="them">Can ride up</td><td class="us"><span class="mark yes">✓</span>Sits flat</td></tr>
+          <tr><td class="row">At the back</td><td class="them">Often a tag</td><td class="us"><span class="mark yes">✓</span>A small logo, on the outside</td></tr>
+          <tr><td class="row">Snug hold</td><td class="them">Yes</td><td class="us"><span class="mark no">✕</span>No. It's a loose fit.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="on-tape">
+  <div class="wrap stack" style="gap:1.1rem">
+    <div class="chyron"><span class="tag">Box News</span><span class="txt">The verdict · 4 times sold out</span></div>
+    <h2>What buyers say.</h2>
+    <div class="rateline">
+      <span class="rating" style="--r:4.55" role="img" aria-label="Rated 4.55 out of 5 in 105 store reviews">
+        <span class="stars base"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+        <span class="fill"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span></span>
+      </span>
+      <span><strong>4.55</strong> from 105 store reviews · Stores in the Netherlands and Germany</span>
+    </div>
+  </div>
+  <div class="wide" style="margin-top:22px;color:var(--ink)">
+    <div class="reviews">
+      <div class="review"><span class="stars" role="img" aria-label="5 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><p>"Bought a pair to try em out after I got an instagram ad, immediately just ordered 5 additional pairs. New go-to underwear. Thanks!"</p><span class="who">Evan</span></div>
+      <div class="review"><span class="stars" role="img" aria-label="5 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><p>"Quality delivery and packaging all superb, bought a bundle of 3"</p><span class="who">Andrew</span></div>
+      <div class="review"><span class="stars" role="img" aria-label="5 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><p>"The boxers fit well and very comfortable"</p><span class="who">Iain</span></div>
+      <div class="review"><span class="stars" role="img" aria-label="5 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><p>"product is as advertised and more!"</p><span class="who">James</span></div>
+      <div class="review"><span class="stars" role="img" aria-label="5 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><p>"Great quality and fit"</p><span class="who">Rob</span></div>
+      <div class="review"><span class="stars" role="img" aria-label="5 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><p>"The best fitting boxers ever!"</p><span class="who">Todd</span></div>
+    </div>
+    <p class="muted" style="font-size:.85rem;margin-top:14px">A selection of our store reviews, word for word. <a href={REVIEWS} rel="sponsored noopener">Read all reviews, the critical ones too</a></p>
+  </div>
+</section>
+
+<section id="bn-box" class="on-snow">
+  <div class="wide">
+    <div class="box">
+      <img src="/box-news/pack.jpg" alt="Three folded Son of John boxer shorts in Oxford Stripe, Navy Gingham and Royal Pinstripe" width="1200" height="1489" loading="lazy">
+      <div class="stack" style="gap:1.05rem">
+        <p class="kicker" style="color:var(--chyron)">Start with three</p>
+        <h2>3-Pack Everyday Office</h2>
+        <p class="muted">Oxford Stripe, Navy Gingham and Royal Pinstripe</p>
+        <div class="rateline"><span class="rating" style="--r:4.55" aria-hidden="true"><span class="stars base"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span><span class="fill"><span class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span></span></span><span class="muted">4.55 from 105 store reviews</span></div>
+        <ul class="ticks"><li>Shirting cotton</li><li>No itchy tag</li><li>Comes in a matching cotton bag</li></ul>
+        <div class="ask">
+          <a class="btn dark" href={SHOP} rel="sponsored noopener">Find your pair</a>
+          <p class="under">1-year worldwide warranty</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="on-tape" id="bn-close">
+  <div class="wide pair">
+    <figure class="still bleed"><img src="/box-news/bn_riley_close.jpg" alt="Riley on the bridge speaking to the camera, a cyclist in boxer shorts passing behind her" width="720" height="456" loading="lazy">
+      <div class="chyron"><span class="tag">Box News</span><span class="txt">sonofjohnlabel.com</span></div>
+    </figure>
+    <div class="stack" style="gap:1.2rem">
+      <h2>Trousers are optional now, Brett.</h2>
+      <div class="signoff"><p class="line">"Find your pair at sonofjohnlabel.com."</p><p class="who">Riley Brooks · Box News, Amsterdam</p></div>
+      <div class="signoff"><p class="line">"Thank you, Riley. And now, the weather."</p><p class="who">Brett · Studio</p></div>
+      <div class="ask">
+        <a class="btn" href={SHOP} rel="sponsored noopener">Find your pair</a>
+        <p class="under">1-year worldwide warranty</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Box News is an invented channel from a Son of John advertisement. Brett, Riley and the people they meet are characters.</p>
+    <p>Son of John · Designed in Amsterdam · sonofjohnlabel.com</p>
+  </div>
+</footer>
+
+<div class="sticky" id="bn-sticky" aria-hidden="true">
+  <div class="s-left"><span>3-Pack Everyday Office</span><span style="font-size:.75rem;color:#C3C8D6">1-year worldwide warranty</span></div>
+  <a href={SHOP} rel="sponsored noopener" tabindex="-1">Find your pair</a>
+</div>
+</div>
+
+<div class="wrap bn-disclaimer">
+  <p class="disclaimer-foot">{SITE.disclaimer}</p>
+</div>
+
+<script is:inline>
+(function () {
+  var bar = document.getElementById('bn-sticky');
+  var start = document.getElementById('bn-report');
+  var hide = [document.getElementById('bn-box'), document.getElementById('bn-close')];
+  var ticking = false;
+  function paint() {
+    ticking = false;
+    var vh = window.innerHeight;
+    var past = start.getBoundingClientRect().top < vh * 0.5;
+    var covered = hide.some(function (el) { var r = el.getBoundingClientRect(); return r.top < vh && r.bottom > 0; });
+    var on = past && !covered;
+    bar.classList.toggle('on', on);
+    bar.setAttribute('aria-hidden', on ? 'false' : 'true');
+    bar.querySelector('a').tabIndex = on ? 0 : -1;
+  }
+  function queue() { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }
+  window.addEventListener('scroll', queue, { passive: true });
+  window.addEventListener('resize', queue);
+  paint();
+})();
+</script>

@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import BoxNews from '../../components/BoxNews.astro';
+import { SITE } from '../../config.js';
+---
+<Base
+  title={`Breaking: thousands of men are out in the snow, in their underwear | ${SITE.name}`}
+  description="Box News sent Riley out in Amsterdam to ask them why. Every man gave her the same answer."
+  image={`${SITE.domain}/box-news/bn_ice.jpg`}
+  bleed
+  noindex
+>
+  <BoxNews />
+</Base>
