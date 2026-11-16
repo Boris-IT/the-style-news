@@ -169,4 +169,9 @@
   #bn-root.bn-root .crawl-track { animation: none; }
   #bn-root.bn-root .sticky { transition: none; }
 }
+/* Stars: both layers the same box, so the gold row covers the grey one exactly (the designer's file was 2px off) */
+#bn-root.bn-root .rating { align-items: center; }
+#bn-root.bn-root .rating .stars { vertical-align: 0; }
+#bn-root.bn-root .rating .fill { display: flex; }
+#bn-root.bn-root .rating .fill .stars { flex: none; }
 .bn-disclaimer .disclaimer-foot { margin-top: 28px; }
