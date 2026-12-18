@@ -92,7 +92,7 @@ export default {
       caption: 'Son of John boxers in pine green.',
       text: [
         `The best-dressed men start from the inside out. Underwear is the most worn and least considered part of any wardrobe, which is exactly why upgrading it makes such a good gift.`,
-        `Son of John is from Amsterdam. The label started in a small storage room and now works from the city's canals. Its boxers are made from 100% certified cotton fabric, with no microplastics against the skin, cut in a classic loose shape with an elasticated waist. The deep pine green is a quiet departure from navy and grey. Each pair arrives in a matching drawstring pouch, so the gift is already wrapped.`,
+        `Son of John is from Amsterdam. The brand started in a small storage room and now works from the city's canals. Its boxers are made from 100% certified cotton fabric, with no microplastics against the skin, cut in a classic loose shape with an elasticated waist. The deep pine green is a quiet departure from navy and grey. Each pair arrives in a matching drawstring pouch, so the gift is already wrapped.`,
       ],
       img2: IMG + 'son-of-john-drawstring-pouch.jpg',
       width2: 798,
