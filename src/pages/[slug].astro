@@ -20,7 +20,7 @@ const more = live
   .sort((x, y) => new Date(y.date) - new Date(x.date))
   .slice(0, 3);
 ---
-<Base title={`${a.title} | ${SITE.name}`} description={a.description} image={a.hero?.src}>
+<Base title={`${a.title} | ${SITE.name}`} description={a.description} image={a.hero?.src && new URL(a.hero.src, SITE.domain).href}>
   <article>
     <p class="kicker">{a.kicker}</p>
     <h1>{a.title}</h1>
@@ -32,7 +32,7 @@ const more = live
 
     {a.hero && (
       <>
-        <img class="hero" src={a.hero.src} alt={a.hero.alt} loading="eager" fetchpriority="high" />
+        <img class="hero" class:list={{ 'hero--full': a.hero.full }} src={a.hero.src} alt={a.hero.alt} width={a.hero.width} height={a.hero.height} loading="eager" fetchpriority="high" />
         <p class="caption">{a.hero.caption}</p>
       </>
     )}
@@ -78,6 +78,39 @@ const more = live
               <p class="tr__text" set:html={b.text} />
             </section>
           );
+
+        if (b.type === 'h2')
+          return <h2 class:list={{ 'h2--rule': b.rule }}>{b.text}</h2>;
+
+        // One present in a gift guide: number, headline, the product's name as a
+        // link, its picture, the copy, "Why he'll love it" and a button.
+        // b.external marks someone else's shop (new tab, not "sponsored").
+        if (b.type === 'gift') {
+          const rel = b.external ? 'nofollow noopener' : 'sponsored noopener';
+          const target = b.external ? '_blank' : undefined;
+          return (
+            <section class="gift">
+              <p class="gift__num">{b.num}</p>
+              <h2>{b.h2}</h2>
+              <p class="gift__name"><a href={b.href} rel={rel} target={target}>{b.name}</a></p>
+              <a class="gift__fig" href={b.href} rel={rel} target={target}>
+                <img src={b.img} alt={b.alt} width={b.width} height={b.height} loading="lazy" />
+              </a>
+              <p class="gift__cap">{b.caption}{b.credit && <span> Photo: {b.credit}.</span>}</p>
+              {b.text.map((t) => <p set:html={t} />)}
+              {b.img2 && (
+                <>
+                  <a class="gift__fig gift__fig--small" href={b.href} rel={rel} target={target}>
+                    <img src={b.img2} alt={b.alt2} width={b.width2} height={b.height2} loading="lazy" />
+                  </a>
+                  <p class="gift__cap">{b.caption2}</p>
+                </>
+              )}
+              <p class="gift__why"><strong>Why he'll love it:</strong> <em>{b.why}</em></p>
+              <a class="cta" href={b.href} rel={rel} target={target}>Shop now →</a>
+            </section>
+          );
+        }
 
         if (b.type === 'entry')
           return (
